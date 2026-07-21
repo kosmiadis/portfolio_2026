@@ -8,7 +8,7 @@ export default function Contact ( ){
         <div className="mt-2 flex flex-col gap-4">
             <h2 className="text-xl">{subtitle}</h2>
             <div className="flex flex-col gap-4">
-                <a href="mailto:vageliskosmiadis@gmail.com" className="underline"><p className="text-xl">{email}</p></a>
+                <a href={"mailto:"+email} className="underline"><p className="text-xl">{email}</p></a>
                 <p className="text-xl italic text-accent">{location}</p>
             </div>
         </div>
