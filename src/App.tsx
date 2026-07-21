@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import CoreLayout from "./components/layouts/CoreLayout"
 import { useTheme } from "./store/theme"
+import { Analytics } from "@vercel/analytics/next"
 
 function App() {
   const { loadTheme, theme } = useTheme();
@@ -11,7 +12,10 @@ function App() {
     loadTheme();
   }, []);
 
-  return <CoreLayout theme={theme} />
+  return <>
+    <CoreLayout theme={theme} />
+    <Analytics />
+  </>
 }
 
 export default App;
