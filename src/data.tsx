@@ -217,7 +217,7 @@ export const data: DataI = {
     contact: {
         title: "Get In Touch",
         subtitle: "Currently open to freelance projects and networking opportunities. Send me a message freely at my personal email down below",
-        email: "vageliskosmiadis@gmail.com", 
+        email: "contact@vageliskosmiadis.me", 
         location: "Thessaloniki, Greece"
     },
 }

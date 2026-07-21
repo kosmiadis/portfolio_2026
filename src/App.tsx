@@ -6,6 +6,7 @@ function App() {
   const { loadTheme, theme } = useTheme();
 
   //load potential saved theme after page loading has finished
+  
   useEffect(() => {
     loadTheme();
   }, []);
@@ -13,4 +14,4 @@ function App() {
   return <CoreLayout theme={theme} />
 }
 
-export default App
+export default App;
