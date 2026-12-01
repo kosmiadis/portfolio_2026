@@ -160,7 +160,7 @@ export const data: DataI = {
         location: "Thessaloniki (Remote)",
         period: "2026",
         highlights: [
-          "Developed and managed fully responsive websites for a diverse clients using Next.js",
+          "Developed and managed fully responsive websites for diverse clients using Next.js",
         ]
       },
       {
