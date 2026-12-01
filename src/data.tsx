@@ -6,7 +6,7 @@ import {
   SiTypescript, SiNextdotjs, SiTailwindcss, SiMongodb, SiPostgresql,
   SiExpress, SiRedux, SiVite,
   SiNetlify,
-  SiVercel, SiCplusplus, SiGnubash
+  SiVercel, SiCplusplus, SiGnubash, SiC
 } from 'react-icons/si';
 import { DiVim } from 'react-icons/di';
 import { FaGithub } from "react-icons/fa";
@@ -136,6 +136,7 @@ export const data: DataI = {
         { name: "Redux", icon: <SiRedux color="#764ABC" /> },
         { name: "Node.js", icon: <FaNodeJs color="#339933" /> },
         { name: "C++", icon: <SiCplusplus color="#3178C6" /> },
+        { name: "C", icon: <SiC color="#3178C6" /> },
         { name: "Express", icon: <SiExpress color="#000000" /> },
         { name: "PostgreSQL", icon: <SiPostgresql color="#4169E1" /> },
         { name: "MongoDB", icon: <SiMongodb color="#47A248" /> },
