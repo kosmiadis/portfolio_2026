@@ -155,7 +155,7 @@ export const data: DataI = {
     description: "A track record of building production-ready applications and collaborating with agile teams.",
     work_history: [
       {
-        work_title: "Project based collaboration with BTechAI startup",
+        work_title: "Project based collaboration with startup",
         location: "Thessaloniki (Remote)",
         period: "2026",
         highlights: [
